@@ -1,0 +1,8 @@
+
+{
+  "name": "Time Note",
+  "description": "大切な時間を記録し、美しく整理するためのカレンダーアプリ。タグ別の色分けや高度な添付機能を備えています。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
